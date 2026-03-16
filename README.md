@@ -1,0 +1,1 @@
+# Pathology-Prior-Driven-Substructure-Aware-Graph-Neural-Network-for-Whole-Slide-Image-Classification
